@@ -6,9 +6,6 @@ the setup menu and greetings behave like the real machine. Runs on **Windows** a
 Supported players: **Megapro MP100NSP** and **MIGAEL**, **Platinum KS5**, **DMD-7000**, **LX-7035**, **WOWE**,
 and the Remix / K-series.
 
-Want to edit Megapro discs (add songs, music videos, a chorus)? That is the **Megapro Song Manager**, a separate
-program (see `SONGMANAGER_README.md`).
-
 Made by **ChiakiMK** · built with Claude (Anthropic) ·
 [Linktree](https://linktr.ee/mitsukisato) · [TikTok](https://www.tiktok.com/@mitsukikaraoke) ·
 [Facebook](https://www.facebook.com/profile.php?id=61593864883476)
