@@ -1,4 +1,4 @@
-# Project : Chiaki
+# Project : Chiaki (DEPRECATED)
 
 An emulator for **Sunplus-based karaoke players**. It runs the player's own firmware, so songs, lyrics, scoring,
 the setup menu and greetings behave like the real machine. Runs on **Windows** and **Android**.
